@@ -6,8 +6,8 @@ A local DNS filter by Mhuradz Alegre (Radz). Android 10 or newer.
 
 | Installation | Signed APK | Android package |
 | --- | --- | --- |
-| New installation or update the Radz package | [Tideguard by Radz](https://github.com/mhuradz/Tideguard-updates/releases/download/v1.5.1/Tideguard-Radz-1.5.1.apk) | `com.radz.tideguard` |
-| Upgrade the original package and keep its settings | [Compatibility update](https://github.com/mhuradz/Tideguard-updates/releases/download/v1.5.1/Tideguard-1.5.1.apk) | `dev.tideguard.app` |
+| New installation or update the Radz package | [Tideguard by Radz](https://github.com/mhuradz/Tideguard-updates/releases/download/v1.5.2/Tideguard-Radz-1.5.2.apk) | `com.radz.tideguard` |
+| Upgrade the original package and keep its settings | [Compatibility update](https://github.com/mhuradz/Tideguard-updates/releases/download/v1.5.2/Tideguard-1.5.2.apk) | `dev.tideguard.app` |
 
 The two packages run the same features. Android treats them as separate apps. Install just the one you need. Only one VPN can be active in a profile. For an existing installation, open **About → Check for updates** to select the correct package automatically.
 
@@ -19,7 +19,7 @@ Signing certificate SHA-256 is `e86a6df9a23e084edd8e055e707ca29b45e1832d22645b23
 
 ## Live filters
 
-Version 1.5.1 lets a signed-in publisher add an app-specific live filter directly from Ad trace after reviewing the domain and package. Tideguard shows the installed icon, app name and package in **Trace an app**. With **Automatic updates** and **App filters** enabled, Tideguard listens for new matching data from Firebase. Connected phones use published changes on new DNS lookups without reconnecting the VPN. Existing connections and cached results can last longer. Offline devices keep the last saved version. The filter editor is for the publisher only. Regular users need no account.
+Ad trace shows only recognized ad domains that received DNS answers. Open a row for details and copy options. Domain matches cannot confirm an ad appeared and may miss unfamiliar providers. On a trusted device the publisher can sign in once in **Filters → Filter admin**. The session persists across restarts until sign-out or loss of access. Use the upload icon beside a domain to publish a rule for one app. Tideguard shows the installed icon, app name and package in **Trace an app**. With **Automatic updates** and **App filters** enabled, Tideguard listens for new matching data from Firebase. Connected phones use published changes on new DNS lookups without reconnecting the VPN. Existing connections and cached results can last longer. Offline devices keep the last saved version. The filter editor is for the publisher only. Regular users need no account.
 
 ## Automatic app filters
 
