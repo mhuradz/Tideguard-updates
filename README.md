@@ -1,21 +1,33 @@
-# Tideguard updates
+# Tideguard for Android
 
-[Download the latest Android release](https://github.com/mhuradz/Tideguard-updates/releases/latest)
+A local DNS filter by Mhuradz Alegre (Radz). Android 10 or newer.
 
-Tideguard is a local DNS filter for Android 10 and newer, developed by Radz. The app can filter DNS for one app or all apps. Ads delivered inside media, through a shared service, or through a separate resolver may still appear.
+## Choose one download
 
-## Install and update
+| Installation | Signed APK | Android package |
+| --- | --- | --- |
+| New installation | [Tideguard by Radz](https://github.com/mhuradz/Tideguard-updates/releases/download/v1.4.0/Tideguard-Radz-1.4.0.apk) | `com.radz.tideguard` |
+| Update a previous Tideguard installation and keep its settings | [Compatibility update](https://github.com/mhuradz/Tideguard-updates/releases/download/v1.4.0/Tideguard-1.4.0.apk) | `dev.tideguard.app` |
 
-Download the APK from Releases. Install it over the existing Tideguard app to keep your settings. On version 1.3 and later, tap the information icon and choose **Check for updates**. After a verified download, Android asks for confirmation before installing. Restart protection after an update.
+The two packages run the same features. Android treats them as separate apps. Install just the one you need. Only one VPN can be active in a profile. Version 1.3 users can get the compatibility update through **About → Check for updates**.
 
-Each release includes a signed APK and a [version file](https://github.com/mhuradz/Tideguard-updates/releases/latest/download/latest.json) with its size and SHA-256 digest.
+Tideguard checks GitHub for app and filter updates when it opens. Select **Update now** to download and verify a new app version or **Later** to dismiss. Android asks before installing. Start protection again after an upgrade.
 
-- Android package `dev.tideguard.app`
-- Signing certificate SHA-256 `e86a6df9a23e084edd8e055e707ca29b45e1832d22645b23ad4d6bd9b2b90d90`
+[Latest release](https://github.com/mhuradz/Tideguard-updates/releases/latest) · [Radz manifest](https://github.com/mhuradz/Tideguard-updates/releases/latest/download/radz.json) · [Compatibility manifest](https://github.com/mhuradz/Tideguard-updates/releases/latest/download/latest.json)
 
-## Privacy
+Signing certificate SHA-256 is `e86a6df9a23e084edd8e055e707ca29b45e1832d22645b23ad4d6bd9b2b90d90`.
 
-Tideguard uses the Android VPN slot to filter DNS locally. It keeps a session log in memory until filtering stops. Aggregate totals, settings and custom rules stay on the device. Usage Access is optional and adds recent activity and service information to the Running apps screen. Update checks and downloads contact GitHub. They do not send your app list, DNS history or device readings.
+## Encrypted app filters
+
+Bundled lists work immediately. To use the [encrypted filter channel](filters/latest.json), open **Filters → Filter updates → Copy device code**. Share the public code privately with the publisher once for approval. Then choose **Check for filters → Download & apply**. The signed revision takes effect on new DNS requests. Clearing data or reinstalling may require another approval. The publisher retains the public keys of approved installations for future revisions.
+
+To investigate a missed ad, tap **Trace an app**, pick the app and start filtering. Use **I saw an ad** in the notification to mark the time. Return to **Ad trace** to review the responding hostnames. **Copy filter** puts one package and hostname on the clipboard. Keep traces and device codes out of public issues. A hostname may serve legitimate content too. Embedded ads, cached content and connections using a separate DNS resolver can still appear.
+
+## Privacy and support
+
+Tideguard uses Android's VPN slot to filter DNS on your phone. The in-memory session log resets when protection stops. Aggregate totals, settings and custom rules stay on the device. Usage Access is optional. The app checks public GitHub metadata on startup. Checks and downloads send no installed app list, traces, device keys or resource measurements. Support links open only when selected.
+
+[Messenger](https://m.me/mhuradz) · [Telegram @mhuradz](https://t.me/mhuradz)
 
 ## Credits
 
