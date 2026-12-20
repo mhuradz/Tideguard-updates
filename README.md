@@ -6,10 +6,10 @@ A local DNS filter by Mhuradz Alegre (Radz). Android 10 or newer.
 
 | Installation | Signed APK | Android package |
 | --- | --- | --- |
-| New installation | [Tideguard by Radz](https://github.com/mhuradz/Tideguard-updates/releases/download/v1.4.0/Tideguard-Radz-1.4.0.apk) | `com.radz.tideguard` |
-| Update a previous Tideguard installation and keep its settings | [Compatibility update](https://github.com/mhuradz/Tideguard-updates/releases/download/v1.4.0/Tideguard-1.4.0.apk) | `dev.tideguard.app` |
+| New installation or update the Radz package | [Tideguard by Radz](https://github.com/mhuradz/Tideguard-updates/releases/download/v1.4.1/Tideguard-Radz-1.4.1.apk) | `com.radz.tideguard` |
+| Upgrade the original package and keep its settings | [Compatibility update](https://github.com/mhuradz/Tideguard-updates/releases/download/v1.4.1/Tideguard-1.4.1.apk) | `dev.tideguard.app` |
 
-The two packages run the same features. Android treats them as separate apps. Install just the one you need. Only one VPN can be active in a profile. Version 1.3 users can get the compatibility update through **About → Check for updates**.
+The two packages run the same features. Android treats them as separate apps. Install just the one you need. Only one VPN can be active in a profile. For an existing installation, open **About → Check for updates** to select the correct package automatically.
 
 Tideguard checks GitHub for app and filter updates when it opens. Select **Update now** to download and verify a new app version or **Later** to dismiss. Android asks before installing. Start protection again after an upgrade.
 
@@ -17,11 +17,13 @@ Tideguard checks GitHub for app and filter updates when it opens. Select **Updat
 
 Signing certificate SHA-256 is `e86a6df9a23e084edd8e055e707ca29b45e1832d22645b23ad4d6bd9b2b90d90`.
 
-## Encrypted app filters
+## Automatic app filters
 
-Bundled lists work immediately. To use the [encrypted filter channel](filters/latest.json), open **Filters → Filter updates → Copy device code**. Share the public code privately with the publisher once for approval. Then choose **Check for filters → Download & apply**. The signed revision takes effect on new DNS requests. Clearing data or reinstalling may require another approval. The publisher retains the public keys of approved installations for future revisions.
+In version 1.4.1 and later, Tideguard checks the [automatic filter channel](filters/auto/latest.json) on startup and after five minutes away. New revisions download and apply automatically. No device code or approval is required. Open **Filters → Filter updates** to see the installed revision, tap **Check now**, or pause automatic updates. An offline or failed check leaves the last verified filters in place.
 
-To investigate a missed ad, tap **Trace an app**, pick the app and start filtering. Use **I saw an ad** in the notification to mark the time. Return to **Ad trace** to review the responding hostnames. **Copy filter** puts one package and hostname on the clipboard. Keep traces and device codes out of public issues. A hostname may serve legitimate content too. Embedded ads, cached content and connections using a separate DNS resolver can still appear.
+The publisher signs each revision. Matching uses salted codes on the phone. The public files contain no readable app names or domains, although a suspected pair can be tested. No DNS activity or installed app list is uploaded. The original encrypted channel is retained for older versions.
+
+To investigate a missed ad, tap **Trace an app**, pick the app and start filtering. Use **I saw an ad** in the notification to mark the time. Return to **Ad trace** to review the responding hostnames. **Copy filter** puts one package and hostname on the clipboard. Keep traces out of public issues. A hostname may serve legitimate content too. Embedded ads, cached content and connections using a separate DNS resolver can still appear.
 
 ## Privacy and support
 
